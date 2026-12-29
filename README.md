@@ -32,7 +32,7 @@ I enjoy turning ideas into apps that are simple to use, on both Android and iOS.
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 
-![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=GabriielB&hide=contribs,prs)
+![GabriielB's GitHub stats](https://github-stats-extended.vercel.app/api?username=GabriielB&show_icons=true&theme=tokyonight)
 
 ### You can find me here
 
